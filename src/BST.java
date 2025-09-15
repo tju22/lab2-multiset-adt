@@ -29,7 +29,7 @@ public class BST {
 
 
     public boolean isEmpty() {
-        return root == null; // TODO implement me!
+        return false; // TODO implement me!
     }
 
     public boolean contains(int item) {
